@@ -12,6 +12,13 @@ body {
   font-family: 'Poppins', sans-serif;
   overflow-x: hidden;
 }
+html, body {
+  width: 100%;
+  max-width: 100vw; /* Viewport Width */
+  overflow-x: hidden; /* Oculta lo que se salga horizontalmente */
+  margin: 0;
+  padding: 0;
+}
 
 /* Efecto de degradado para el fondo */
 .bg-gradient-soft {
